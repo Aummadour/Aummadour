@@ -18,6 +18,7 @@ I also operate a self-hosted fleet of AI coding agents and contribute to open-so
 ### [OpenRig](https://github.com/mvschwarz/openrig)
 
 - [#4479 — Move open work between agent seats](https://github.com/mvschwarz/openrig/pull/4479) and [#4707 — Transfer eligible reminders with that work](https://github.com/mvschwarz/openrig/pull/4707): merged features supporting better work handoffs and continuity across agents.
+- [#3324 — Private Slack channel integration and setup documentation](https://github.com/mvschwarz/openrig/pull/3324): added opt-in private-channel support and documented app permissions, verification, and shared-channel setup.
 - [#5757 — More accurate agent-send advisories](https://github.com/mvschwarz/openrig/pull/5757): reports observed activity rather than an unverified identity mismatch.
 - [#5593 — More reliable pull status reporting](https://github.com/mvschwarz/openrig/pull/5593): surfaces a cursor advisory without incorrectly failing the pull.
 - [#5367 — Improved terminal UI connection handling](https://github.com/mvschwarz/openrig/pull/5367): preserves the control socket when a client disconnects and supports orderly shutdown.
